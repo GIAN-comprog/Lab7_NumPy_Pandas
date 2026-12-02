@@ -1,0 +1,19 @@
+SECOM NUMERICAL DATA ANALYSIS
+Student: Bernardo
+Student ID: TUPM-26-4349
+Random Seed: 1
+Verification Value: 45
+Sample Size: 228
+Assigned Features: Feature_300,Feature_020,Feature_444,Feature_559,Feature_277
+Pass Records: 209
+Fail Records: 19
+Sample Failure: 8.33%
+Highest-SD Feature: Feature_277
+Highest Sample SD: 1.2212167324831762
+Verification: PASSED
+
+Interpretation Notes:
+- Median imputation supports descriptive analysis.
+- Raw variability does not imply feature importance.
+- Group differnces do not establish failure causes.
+- Sample failure percentage is not prediction accuracy.
