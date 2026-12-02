@@ -1,0 +1,11 @@
+STATISTICAL ROBUSTNESS AND SENSITIVITY REPORT
+Student: BERNARDO (TUPM-26-4349) | Random Seed: 264349
+Bootstrap Repetitions: 290
+Selected Features: Feature_016, Feature_127, Feature_428, Feature_526, Feature_548
+Largest Change in Mean Difference: 0.1803
+Features with Changed Difference Sign: 0
+Features with Changed Ranking: 0
+Reproducibility Verified: True
+
+Interpretation:
+Comparing available-case analysis against full-dataset median imputation evaluates whether missing-data handling alters group mean differences, 95% confidence intervals, or feature importance rankings under stratified bootstrap resampling.
